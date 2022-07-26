@@ -18,7 +18,7 @@ Features:
 
 
 One possible HW configuration - just baluns and connectors
-https://user-images.githubusercontent.com/4325054/181057831-c783db1f-46cc-440a-b5e3-9a0cb9b9c1c3.png
+![](https://user-images.githubusercontent.com/4325054/181061849-bf14cb5f-ddc1-4078-9979-bb544de8dfee.png)
 
 Another possible configuration with AFE/connectors copied from Phaser project
 ![](https://user-images.githubusercontent.com/4325054/144922291-439894c8-c6c5-4e1d-9f7b-5d1cb88af949.png)
