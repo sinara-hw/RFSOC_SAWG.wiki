@@ -6,13 +6,15 @@ Depending on the gateware/firmware/AFE configuration the module can serve as a S
 Features:
 - RFSOC ZU27DR / ZU47DR
 - support for EEM and DIOT connectors (assembly variant)
-- SMPM ADC and DAC connectors
-- firefly on-board connector with optional front panel fiber MTP connector (2x 100Gbit)
-- SD card connector
-- Ethernet connector for debugging
+- SMPM ADC and DAC connectors; DAC connectors exposed to panel
+- SMPM ADC and DAC clock inputs
+- firefly on-board connector with optional front panel fiber MTP connector (100Gbit) or QSFP connector
+- dual SFP cage accessible from the front panel
+- SD card connector (accessible inside)
+- Ethernet connector for debugging (accessible inside)
 - USB JTAG/console
 - JTAG over DIOT backplane support
-- External clock input from DIOT backplane and front panel
+- External reference clock input from DIOT backplane and front panel
 - DIOT power sequencing
 
 
