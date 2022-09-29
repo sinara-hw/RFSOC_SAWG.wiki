@@ -9,9 +9,9 @@ Features:
 - SMPM ADC and DAC connectors; DAC connectors exposed to panel
 - SMPM ADC and DAC clock inputs
 - firefly on-board connector with optional front panel fiber MTP connector (100Gbit) or QSFP connector
-- dual SFP cage accessible from the front panel
+- dual SFP cage accessible from the front panel (using mezzanine and Samtec Flyover cable)
 - SD card connector (accessible inside)
-- Ethernet connector for debugging (accessible inside)
+- Ethernet connector for debugging (via optional mezzanine)
 - USB JTAG/console
 - JTAG over DIOT backplane support
 - External reference clock input from DIOT backplane and front panel
@@ -20,8 +20,5 @@ Features:
 
 
 One possible HW configuration - just baluns and connectors
-![](https://user-images.githubusercontent.com/4325054/181061849-bf14cb5f-ddc1-4078-9979-bb544de8dfee.png)
-
-Another possible configuration with AFE/connectors copied from Phaser project
-![](https://user-images.githubusercontent.com/4325054/144922291-439894c8-c6c5-4e1d-9f7b-5d1cb88af949.png)
+![](https://user-images.githubusercontent.com/4325054/193119276-6ff5ae9d-1dc5-4aa9-80b0-d1a1907951a8.png)
 
